@@ -1,0 +1,295 @@
+{
+  "profile": {
+    "name": "Moch Zainur Rozikin",
+    "firstName": "Zain",
+    "brand": "zain",
+    "role": "Cyber Security",
+    "location": "Indonesia",
+    "available": true,
+    "portrait": "/images/foto-zain.webp",
+    "portraitHover": "/images/portrait-symbiote.webp",
+    "intro": "Memadukan desain, kode, dan sedikit rasa penasaran untuk menciptakan pengalaman digital yang berkesan.",
+    "about": "Sebagai mahasiswa Fakultas Ilmu Komputer Universitas Modern Al Rifa`IE, Aku berfokus pada pengembangan teknologi yang tidak hanya fungsional, tetapi juga menghadirkan pengalaman digital yang menarik dan berdampak.",
+    "aboutMore": "Dari ide pertama sampai interaksi terkecil, saya menikmati setiap proses mengubah hal yang kompleks menjadi pengalaman yang sederhana, intuitif, dan punya karakter.",
+    "email": "zainurm94@gmail.com",
+    "github": "https://github.com/zainurm94-svg",
+    "instagram": "https://www.instagram.com/Mhmdzainur018",
+    "linkedin": ""
+  },
+  "pages": {
+    "heroGreeting": "Hai, Saya",
+    "heroLineOne": "Kreatif",
+    "heroLineTwo": "Cyber Security",
+    "heroEyebrow": "Sedikit desain. Sedikit kode. Sedikit keamanan. Banyak rasa ingin tahu.",
+    "aboutTitle": "Membangun sesuatu. Mengamankan hal yang penting",
+    "aboutHeadline": "pikiran yang penuh rasa ingin tahu,\nberjiwa pembuat.",
+    "educationTitle": "Perjalanan sejauh ini.",
+    "educationDescription": "Setiap langkah menyimpan pelajaran. Ini beberapa tempat di mana rasa penasaran saya mulai tumbuh.",
+    "frameworksTitle": "Perangkat kerja sehari-hari saya.",
+    "frameworksDescription": "Teknologi yang saya pilih untuk mengubah ide menjadi pengalaman. Pilih satu untuk mengenalnya lebih dekat.",
+    "skillsTitle": "Ide yang bagus,\nDibangun dengan tepat.",
+    "projectsTitle": "Karya pilihan.",
+    "projectsDescription": "Beberapa ide yang sudah menemukan bentuknya. Dibuat dengan hati, dirapikan sampai detail terakhir.",
+    "contactTitle": "Punya ide?\nMari wujudkan.",
+    "contactDescription": "Punya project menarik atau sekadar ingin menyapa? Saya selalu terbuka untuk percakapan yang baik.",
+    "footerNote": "Dirancang dengan matang. Dikembangkan dengan cermat."
+  },
+  "card": {
+    "heading": "INDEPENDENT",
+    "roleText": "",
+    "mark": "*",
+    "titleLineOne": "CYBER",
+    "titleLineTwo": "SECURITY",
+    "editionLabel": "EST.",
+    "editionYear": "2026",
+    "portrait": "",
+    "portraitHover": "",
+    "photoCaption": "ALWAYS A WORK IN PROGRESS.",
+    "displayName": "",
+    "identifier": "01 / IDN",
+    "footerLineOne": "DESIGN WITH INTENTION.",
+    "footerLineTwo": "BUILD WITH CURIOSITY.",
+    "strapText": "DESIGN + CODE + SECURITY",
+    "brandText": "",
+    "logoImage": "",
+    "signatureText": "zain",
+    "signatureImage": "",
+    "accentColor": "#437bf0",
+    "paperColor": "#deded0",
+    "dragHint": "Tarik kartunya. Ada sedikit cerita di setiap gerakan.",
+    "keyboardHint": "Drag / arrow keys. Home to reset.",
+    "resetLabel": "Reset posisi kartu"
+  },
+  "copy": {
+    "navHome": "Halaman Utama",
+    "navAbout": "Tentang Saya",
+    "navProjects": "Project",
+    "navContact": "Kontak",
+    "heroExplore": "Jelajahi karya saya",
+    "heroContact": "Mari berdiskusi",
+    "findMe": "IKUTI SAYA DI",
+    "scrollLabel": "SCROLL UNTUK MELIHAT LEBIH LANJUT",
+    "heroLocationLabel": "BERBASIS DI",
+    "aboutEyebrow": "SOSOK DI BALIK PIKSEL",
+    "aboutSmallGreeting": "Sedikit tentang saya",
+    "aboutMeet": "Salam kenal",
+    "aboutLearning": "Terus belajar. Terus berkarya.",
+    "aboutToolkit": "Melihat lebih dekat perangkat kerja saya",
+    "educationEyebrow": "PENDIDIKAN & PENGEMBANGAN DIRI",
+    "skillsEyebrow": "KEAHLIAN YANG SAYA BAWA",
+    "skillsDescription": "Desain yang punya arah.\nKode yang punya tujuan.",
+    "frameworksEyebrow": "ALAT DI BALIK SETIAP KARYA",
+    "projectsEyebrow": "BEBERAPA KARYA DAN SERTIFIKAT SAYA",
+    "filterAll": "Semua",
+    "filterWeb": "Web Development",
+    "filterDesign": "Sertifikat",
+    "projectsFootnote": "Good work comes from good conversations.",
+    "projectsConversation": "Mari kita mulai",
+    "contactEyebrow": "MARI CIPTAKAN SESUATU YANG BERMAKNA",
+    "contactAvailable": "Open for thoughtful collaborations",
+    "contactBusy": "Currently focused on ongoing projects",
+    "contactFormIntro": "Ceritakan sedikit tentang ide Anda.",
+    "contactName": "Nama kamu",
+    "contactNamePlaceholder": "Siapa nama kamu?",
+    "contactEmail": "Alamat email",
+    "contactEmailPlaceholder": "hello@you.com",
+    "contactMessage": "Apa yang sedang kamu pikirkan?",
+    "contactMessagePlaceholder": "Ceritakan ide, project, atau sekadar bilang halo...",
+    "contactPrivacy": "Pesan dikirim lewat aplikasi email kamu.",
+    "contactSubmit": "Kirim lewat email",
+    "contactSending": "Mengirim...",
+    "contactSuccessEyebrow": "IT STARTS WITH A HELLO",
+    "contactSuccessTitle": "Pesanmu sudah masuk.",
+    "contactSuccessBody": "Terima kasih sudah menyapa. Saya akan membalas lewat email yang kamu berikan.",
+    "contactAnother": "Kirim pesan lainnya",
+    "footerSignoff": "SELALU INGIN TAHU.\nSELALU BERKARYA.",
+    "footerCredit": "Dirancang & dibangun dengan penuh tujuan.",
+    "footerAdmin": "Studio access",
+    "loadingCaption": "A LITTLE PATIENCE. GOOD THINGS ARE COMING.",
+    "projectBack": "Back to selected work",
+    "projectConcept": "Independent concept project",
+    "projectIdea": "THE IDEA",
+    "projectIdeaTitle": "Thoughtfully imagined.\nCarefully brought to life.",
+    "projectApproach": "The approach",
+    "projectUpNext": "UP NEXT",
+    "galleryLabel": "Take a closer look",
+    "projectView": "VIEW PROJECT",
+    "projectEmpty": "Belum ada project di kategori ini. Nantikan karya selanjutnya.",
+    "projectDiscipline": "THE DISCIPLINE",
+    "projectToolkit": "THE TOOLKIT",
+    "projectYear": "THE YEAR",
+    "projectVisit": "Visit website"
+  },
+  "education": [
+    {
+      "id": "university",
+      "school": "UNIVERSITAS MODERN AL RIFA`IE INDONESIA",
+      "degree": "S1 Teknik Informatika",
+      "period": "",
+      "location": "Indonesia",
+      "description": "Mendalami rekayasa perangkat lunak, interaksi manusia dan komputer, serta merangkai ide menjadi produk digital.",
+      "logo": "/images/logo-umar.webp"
+    },
+    {
+      "id": "high-school",
+      "school": "SMAS ROUDATUL ULUM",
+      "degree": "IPS",
+      "period": "",
+      "location": "Indonesia",
+      "description": "Tempat saya menulis baris kode pertama dan mulai jatuh hati pada desain serta pengembangan web.",
+      "logo": "/images/logo-sma.webp"
+    },
+    {
+      "id": "middle-school",
+      "school": "MTS MAMBAUL JADID",
+      "degree": "Sekolah Menengah Pertama",
+      "period": "",
+      "location": "Indonesia",
+      "description": "Langkah awal untuk bertanya, mencoba hal baru, dan menemukan rasa penasaran yang tidak pernah berhenti.",
+      "logo": "/images/logo-mts.webp"
+    }
+  ],
+  "frameworks": [
+    {
+      "id": "react",
+      "name": "React",
+      "category": "UI LIBRARY",
+      "description": "Antarmuka yang terasa hidup, dirangkai dari komponen yang reusable dan mudah dikembangkan.",
+      "symbol": "react",
+      "logo": ""
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "category": "REACT FRAMEWORK",
+      "description": "Fondasi aplikasi full-stack dengan routing, rendering, dan performa yang dipikirkan dari awal.",
+      "symbol": "nextjs",
+      "logo": ""
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "TYPED JAVASCRIPT",
+      "description": "Kode yang lebih jelas, aman, dan menyenangkan untuk dirawat seiring produk berkembang.",
+      "symbol": "typescript",
+      "logo": ""
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind CSS",
+      "category": "CSS FRAMEWORK",
+      "description": "Sistem styling yang konsisten untuk menerjemahkan detail desain ke berbagai ukuran layar.",
+      "symbol": "tailwind",
+      "logo": ""
+    },
+    {
+      "id": "gsap",
+      "name": "GSAP",
+      "category": "MOTION ENGINE",
+      "description": "Choreography yang halus, dari micro-interaction kecil sampai pengalaman scroll yang sinematik.",
+      "symbol": "gsap",
+      "logo": ""
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "SERVER RUNTIME",
+      "description": "Menghubungkan pengalaman visual dengan data, autentikasi, dan fondasi server yang dapat diandalkan.",
+      "symbol": "nodejs",
+      "logo": ""
+    }
+  ],
+  "skills": [
+    {
+      "id": "web",
+      "title": "Web App Security",
+      "description": "Mengidentifikasi dan menambal (memperbaiki) kerentanan web yang umum terjadi (OWASP Top 10) untuk membangun aplikasi yang tangguh.",
+      "tools": [
+        "Burp Suite",
+        "OWASP ZAP",
+        "Browser DevTools"
+      ]
+    },
+    {
+      "id": "pentest",
+      "title": "Penetration Testing",
+      "description": "Melakukan simulasi serangan dunia nyata dan penilaian kerentanan untuk mengungkap kelemahan sistem.",
+      "tools": [
+        "Kali Linux",
+        "Nmap",
+        "Metasploit Framework",
+        "Gobuster / Dirsearch"
+      ]
+    },
+    {
+      "id": "network",
+      "title": "Network & Linux Security",
+      "description": "Memantau lalu lintas jaringan, mengatur firewall, dan mengamankan server Linux.",
+      "tools": [
+        "Wireshark",
+        "Bash Scripting",
+        "UFW / iptables",
+        "OpenSSH"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "orbit",
+      "slug": "orbit-dashboard",
+      "title": "Desain aplikasi",
+      "category": "Web Development",
+      "year": "2025",
+      "summary": "Data yang kompleks, dalam pengalaman yang terasa sederhana.",
+      "description": "Konsep dashboard analitik untuk membantu tim melihat gambaran besar dengan lebih jernih. Orbit menempatkan data yang penting di depan dan menghadirkan visualisasi yang mudah dipahami tanpa terasa penuh.",
+      "challenge": "Menyusun banyak informasi ke dalam hierarki yang mudah dipindai, dengan sistem komponen yang konsisten dan tampilan gelap yang nyaman digunakan setiap hari.",
+      "image": "/images/project-orbit.webp",
+      "gallery": [],
+      "tools": [
+        "Figma",
+        "Design System",
+        "Prototyping"
+      ],
+      "url": "",
+      "featured": true
+    },
+    {
+      "id": "cert-ai",
+      "slug": "e-sertifikat",
+      "title": "E Sertifikat",
+      "category": "UI/UX Design",
+      "year": "2026",
+      "summary": "AI Upskilling Program (14 Jam Pembelajaran)\nRemote Skills Academy (Didukung oleh Google.org, ADB, & AVPN) | Nov 2026",
+      "description": "AI Upskilling Program (14 Jam Pembelajaran)\nRemote Skills Academy (Didukung oleh Google.org, ADB, & AVPN) | Nov 2026",
+      "challenge": "",
+      "image": "/images/sertifikat-ai.webp",
+      "gallery": [],
+      "tools": [
+        "Sertifikat"
+      ],
+      "url": "",
+      "featured": false
+    },
+    {
+      "id": "cert-cyber",
+      "slug": "sertifikat",
+      "title": "E Sertifikat",
+      "category": "UI/UX Design",
+      "year": "2026",
+      "summary": "Seminar Cyber Security: \"Securing the Connected World\"\nHimpunan Mahasiswa Informatika – Universitas Widya Gama Malang | November 2026",
+      "description": "Seminar Cyber Security: \"Securing the Connected World\"\nHimpunan Mahasiswa Informatika – Universitas Widya Gama Malang | November 2026",
+      "challenge": "",
+      "image": "/images/sertifikat-cyber.webp",
+      "gallery": [],
+      "tools": [
+        "Sertifikat"
+      ],
+      "url": "",
+      "featured": false
+    }
+  ],
+  "settings": {
+    "languageMode": false,
+    "language": "id"
+  }
+}
